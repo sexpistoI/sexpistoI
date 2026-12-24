@@ -3,7 +3,7 @@
   　<img src="https://komarev.com/ghpvc/?username=rxquiems&style=flat&color=E08FBA&label=𖹭&abbreviated=true">
 </a>
 
-<p align="center"><img width="275" height="500" alt="1000032736" src="https://github.com/user-attachments/assets/8b3f427f-b54a-4e73-b22d-1172a625267c" />
+<p align="center"><p align="center"><img width="439" height="569" alt="1000031298" src="https://github.com/user-attachments/assets/f7cc0611-21fd-40fb-a925-93800aa98e0b" />
 
 
 
